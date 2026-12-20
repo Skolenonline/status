@@ -1,31 +1,35 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+owner: Skolenonline
+repo: status
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: Halls
+    url: https://halls.norewyn.academy
+  - name: norewyn.com
+    url: https://norewyn.com
+  - name: INHS
+    url: https://inhs.norewyn.academy
+  - name: Officina
+    url: https://officina.norewyn.academy
+  - name: Lusoria
+    url: https://lusoria.norewyn.academy
+  - name: Eras
+    url: https://eras.norewyn.academy
+  - name: Tellus
+    url: https://tellus.norewyn.academy
+  - name: Agora
+    url: https://agora.norewyn.academy
+  - name: Booking
+    url: https://booking.norewyn.com
+  - name: Realm
+    url: https://realm.norewyn.academy
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  cname: status.norewyn.com
+  name: Norewyn status
+  introTitle: "Driftsstatus for Norewyn"
+  introMessage: Her kan du se, om Norewyns sider er oppe. Siden opdateres hvert 5. minut.
   navbar:
     - title: Status
       href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
-
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
+    - title: norewyn.com
+      href: https://norewyn.com
